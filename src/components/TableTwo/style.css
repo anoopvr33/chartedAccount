@@ -1,0 +1,17 @@
+.table-two-row {
+  display: flex;
+  align-items: center;
+  width: 100vh;
+  background-color: rgb(255, 255, 255);
+  /* border-bottom: 3px solid rgb(164, 139, 255); */
+  padding: 10px 20px;
+  justify-content: space-between;
+  border-radius: 10px;
+}
+.table-two {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  /* margin-top: 20px; */
+  margin: 10px auto;
+}

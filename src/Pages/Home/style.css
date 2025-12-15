@@ -1,0 +1,52 @@
+.home-main {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: rgb(238, 238, 238);
+  width: 100%;
+  max-width: 100rem;
+}
+.data-pages {
+  width: 100%;
+  margin-top: 10vh;
+  height: auto;
+  padding: 10px;
+  background-color: rgb(255, 255, 255);
+  display: grid;
+  overflow: scroll;
+  height: 90vh;
+  /* place-content: center; */
+  /* justify-content: center; */
+  /* place-content: center; */
+  /* display: ; */
+}
+.data-pages::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+.data-pages::-webkit-scrollbar-thumb {
+  background-color: rgb(114, 91, 152);
+  border-radius: 20px;
+}
+
+.data-pages::-webkit-scrollbar-corner {
+  background-color: rgb(36, 37, 37);
+}
+.data-pages::-webkit-scrollbar-track-piece {
+  background-color: rgb(23, 23, 23);
+  /* padding: 5px; */
+  /* width: 15px; */
+}
+
+@media screen and (max-width: 700px) {
+  .home-main {
+    flex-direction: column;
+    gap: 0px;
+  }
+  .data-pages {
+    margin-top: 10px;
+  }
+  .data-pages::-webkit-scrollbar {
+    display: none;
+  }
+}
